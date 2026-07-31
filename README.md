@@ -58,5 +58,5 @@ Simulation comparing camera lens behavior with the human eye.
 
 ## 📫 Connect With Me
 
-- LinkedIn: (Add your LinkedIn profile here)
-- Email: (Add your email here)
+- LinkedIn: (linkedin.com/in/dhruthic)
+- Email: (dhruthic13022005@gmail.com)
